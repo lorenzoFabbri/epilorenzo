@@ -5,11 +5,11 @@ page-layout: full
 
 # Lorenzo Fabbri
 
-**Postdoctoral Fellow** at the *[Genetic and Molecular Epidemiology Group](https://www.cnio.es/investigacion-e-innovacion/programas-cientificos/programa-de-genomica-del-cancer/grupo-de-epidemiologia-genetica-y-molecular/)*, [Centro Nacional de Investigaciones Oncológicas (CNIO)](https://www.cnio.es/).
+**Juan de la Cierva Fellow**, [CIBERONC](https://www.ciberonc.es/), at the *[Genetic and Molecular Epidemiology Group](https://www.cnio.es/investigacion-e-innovacion/programas-cientificos/programa-de-genomica-del-cancer/grupo-de-epidemiologia-genetica-y-molecular/)*, [Centro Nacional de Investigaciones Oncológicas (CNIO)](https://www.cnio.es/).
 
 ## About Me
 
-I am a cancer epidemiologist at the Spanish National Cancer Research Centre (CNIO) in Madrid, where I am a postdoctoral fellow in the Genetic and Molecular Epidemiology Group and hold a Juan de la Cierva fellowship (2026–2029). My research asks what medicines do to the risk of cancer. I estimate the effect of starting one drug rather than another by emulating target trials on routine health records, mainly in pancreatic and bladder cancer, and report each result across social groups where the data allow.
+I am a cancer epidemiologist and Juan de la Cierva fellow (2026–2029) at CIBERONC, based in the Genetic and Molecular Epidemiology Group at the Spanish National Cancer Research Centre (CNIO) in Madrid. My research asks what medicines do to the risk of cancer. I estimate the effect of starting one drug rather than another by emulating target trials on routine health records, mainly in pancreatic and bladder cancer, and report each result across social groups where the data allow.
 
 My training is in environmental epidemiology and causal inference. For my PhD in Biomedicine at Universitat Pompeu Fabra (2021–2025), in the Childhood and Environment group at ISGlobal under Prof. Martine Vrijheid and Dr. Léa Maitre, I studied early-life exposure to environmental chemicals and child neurodevelopment in the HELIX and ATHLETE cohorts, using the parametric g-formula, evidence triangulation and multi-omic data. Between the PhD and CNIO I was a postdoctoral researcher in the Rakislova Lab at ISGlobal, working on the cancer genomics of vulvar and penile squamous cell carcinoma.
 
@@ -38,7 +38,7 @@ Originally from San Marino 🇸🇲, currently based in Spain 🇪🇸.
 ::: {.news}
 
 **December 2026**
-Starting a Juan de la Cierva fellowship at CNIO (2026–2029).
+Starting a Juan de la Cierva fellowship (2026–2029) with CIBERONC, in the same group at CNIO.
 
 **September 2026**
 Completed the University Expert Diploma in Advanced Methods of Applied Statistics (UNED).
